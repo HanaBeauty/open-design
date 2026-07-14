@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "hana-beauty-design-system-skill-mrkqhxag",
+  "title": "Hana Beauty Design System Skill",
+  "version": "0.1.0",
+  "description": "--- name: hana-beauty-design-system description: Use the optimized Hana Beauty Design System to create premium Japanese beauty artifacts without re-asking for brand direction. version: 1.1.0 brand_id: hana-beauty-design-",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

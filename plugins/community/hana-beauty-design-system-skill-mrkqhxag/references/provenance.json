@@ -1,0 +1,19 @@
+{
+  "candidateId": "42fa89d8-98c3-48f1-9bff-b18228dada61",
+  "projectId": "brand-hana-beauty-design-system-75a57d",
+  "runId": "30933695-277f-4a45-bf8d-cb63ac519a72",
+  "conversationId": "8aa38a60-a955-4eda-9827-6716f965c515",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1784033556158
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 2141,
+      "copied": true
+    }
+  ]
+}
